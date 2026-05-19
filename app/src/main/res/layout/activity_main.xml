@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#E8F5E9">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🌱 Raitha-Varta"
+            android:textSize="34sp"
+            android:textStyle="bold"
+            android:textColor="#1B5E20"
+            android:layout_gravity="center"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Smart Farming Flashcards"
+            android:textSize="18sp"
+            android:textColor="#388E3C"
+            android:layout_gravity="center"
+            android:layout_marginBottom="30dp"/>
+
+        <Button
+            android:id="@+id/btnRice"
+            android:layout_width="match_parent"
+            android:layout_height="65dp"
+            android:text="🌾 Rice"
+            android:textSize="18sp"
+            android:textColor="#fff"
+            android:backgroundTint="#43A047"
+            android:layout_marginBottom="16dp"/>
+
+        <Button
+            android:id="@+id/btnTomato"
+            android:layout_width="match_parent"
+            android:layout_height="65dp"
+            android:text="🍅 Tomato"
+            android:textSize="18sp"
+            android:textColor="#fff"
+            android:backgroundTint="#E53935"
+            android:layout_marginBottom="16dp"/>
+
+        <Button
+            android:id="@+id/btnCoconut"
+            android:layout_width="match_parent"
+            android:layout_height="65dp"
+            android:text="🥥 Coconut"
+            android:textSize="18sp"
+            android:textColor="#fff"
+            android:backgroundTint="#8D6E63"
+            android:layout_marginBottom="16dp"/>
+
+        <Button
+            android:id="@+id/btnAreca"
+            android:layout_width="match_parent"
+            android:layout_height="65dp"
+            android:text="🌴 Areca Nut"
+            android:textSize="18sp"
+            android:textColor="#fff"
+            android:backgroundTint="#6D4C41"/>
+
+        <Button
+            android:id="@+id/btnAI"
+            android:layout_width="match_parent"
+            android:layout_height="65dp"
+            android:text="🤖 Ask Expert AI"
+            android:textSize="18sp"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#1565C0"
+            android:layout_marginTop="20dp"/>
+
+    </LinearLayout>
+
+</ScrollView>
